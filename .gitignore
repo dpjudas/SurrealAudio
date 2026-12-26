@@ -13,3 +13,5 @@
 .cache
 *.kate-swp
 *.geany
+/.cppbuild
+/*.sln
